@@ -1,0 +1,5 @@
+name=VehicleClimb
+id=vehicleclimb
+description=Allows players to climb on top of vehicles. Right-click a stopped vehicle to climb on the roof or hood. Build 42 compatible, multiplayer hosted safe.
+modversion=1.0
+pzversion=42
